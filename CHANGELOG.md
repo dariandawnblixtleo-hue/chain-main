@@ -4,14 +4,20 @@
 
 ### Improvements
 
+- [#1329](https://github.com/crypto-org-chain/chain-main/pull/1329) feat!: Cosmos-sdk v0.55 integration, see `doc/release-notes/v9.md`.
+- [#1328](https://github.com/crypto-org-chain/chain-main/pull/1328) feat!: v9 upgrade with cometbft v0.38.26 to verify ML-DSA-65 IBC headers.
 - [#1304](https://github.com/crypto-org-chain/chain-main/pull/1304) feat(upgrade): add module account converter for upgrade.
 
 ### Bugfixes
 
+- [#1324](https://github.com/crypto-org-chain/chain-main/pull/1324) fix: bound memory of tx search by event queries.
+- [#1325](https://github.com/crypto-org-chain/chain-main/pull/1325) fix(ci): convert integration test coverage with the Go toolchain that built the test binary.
 - [#1305](https://github.com/crypto-org-chain/chain-main/pull/1305) fix(x/tieredrewards): block vesting accounts from creating tier positions.
 - [#1308](https://github.com/crypto-org-chain/chain-main/pull/1308) fix(x/tieredrewards)!: harden position delegator address derivation against pre-creation squatting. 
 - [#1311](https://github.com/crypto-org-chain/chain-main/pull/1311) fix(ci): upgrade nixPkgs to latest 25.11 latest patch.
 - [#1312](https://github.com/crypto-org-chain/chain-main/pull/1312) fix(x/nft): validate denom `Id` (IBC-aware) instead of `Name` in genesis, so denoms with free-form names round-trip through export/import.
+- [#1331](https://github.com/crypto-org-chain/chain-main/pull/1331) fix(x/tieredrewards)!: use bond denom balance for rewards pool check and position withdrawals.
+- [#1332](https://github.com/crypto-org-chain/chain-main/pull/1332) fix(app)!: reject transaction fees in denoms other than the bond denom, disable `MsgDepositValidatorRewardsPool` and `MsgFundCommunityPool` and remove non-bond denoms from distribution state in the v9 upgrade.
 
 ### Chores
 
